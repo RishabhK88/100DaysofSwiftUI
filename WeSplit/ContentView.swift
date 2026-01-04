@@ -10,6 +10,16 @@ struct ContentView: View {
     @State private var alertMessage = ""
     @State private var questionCount = 1
     
+    struct FlagImage: View {
+        var imageName: String
+    
+        var body: some View {
+            Image(imageName)
+                .clipShape(.capsule)
+                .shadow(radius: 5)
+        }
+    }
+    
     var body: some View {
         ZStack {
             RadialGradient(stops: [
@@ -43,9 +53,7 @@ struct ContentView: View {
                             Button {
                                 flagTapped(number)
                             } label: {
-                                Image(countries[number])
-                                    .clipShape(.capsule)
-                                    .shadow(radius: 5)
+                                FlagImage(imageName: countries[number])
                             }
                         }
                     }
