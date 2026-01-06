@@ -24,9 +24,9 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		48308DB32F07B1A0009B6182 /* WeSplit.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WeSplit.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		48308DC02F07B1A2009B6182 /* WeSplitTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WeSplitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		48308DCA2F07B1A2009B6182 /* WeSplitUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WeSplitUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		48308DB32F07B1A0009B6182 /* WeSplit.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = WeSplit.app; path = "/Users/rishabhk/Desktop/WeSplit/build/Debug-iphoneos/WeSplit.app"; sourceTree = "<absolute>"; };
+		48308DC02F07B1A2009B6182 /* WeSplitTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = WeSplitTests.xctest; path = "/Users/rishabhk/Desktop/WeSplit/build/Debug-iphoneos/WeSplit.app/PlugIns/WeSplitTests.xctest"; sourceTree = "<absolute>"; };
+		48308DCA2F07B1A2009B6182 /* WeSplitUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = WeSplitUITests.xctest; path = "/Users/rishabhk/Desktop/WeSplit/build/Debug-iphoneos/WeSplitUITests-Runner.app/PlugIns/WeSplitUITests.xctest"; sourceTree = "<absolute>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -78,18 +78,7 @@
 				48308DB52F07B1A0009B6182 /* WeSplit */,
 				48308DC32F07B1A2009B6182 /* WeSplitTests */,
 				48308DCD2F07B1A2009B6182 /* WeSplitUITests */,
-				48308DB42F07B1A0009B6182 /* Products */,
 			);
-			sourceTree = "<group>";
-		};
-		48308DB42F07B1A0009B6182 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				48308DB32F07B1A0009B6182 /* WeSplit.app */,
-				48308DC02F07B1A2009B6182 /* WeSplitTests.xctest */,
-				48308DCA2F07B1A2009B6182 /* WeSplitUITests.xctest */,
-			);
-			name = Products;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -196,7 +185,7 @@
 			mainGroup = 48308DAA2F07B1A0009B6182;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 48308DB42F07B1A0009B6182 /* Products */;
+			productRefGroup = 48308DAA2F07B1A0009B6182;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
