@@ -10,6 +10,9 @@ struct ContentView: View {
     @State private var alertMessage = ""
     @State private var questionCount = 1
     
+    @State private var flagRot = 0.0
+    @State private var rotatingFlag: Int? = nil
+    
     struct FlagImage: View {
         var imageName: String
     
@@ -55,6 +58,11 @@ struct ContentView: View {
                             } label: {
                                 FlagImage(imageName: countries[number])
                             }
+                            .rotation3DEffect(.degrees(rotatingFlag == number ? flagRot : 0), axis: (x: 0, y: 1, z: 0))
+                            .opacity(rotatingFlag == nil
+                                     ? 1
+                                     : (rotatingFlag == number ? 1 : 0.25))
+                            .animation(.easeIn(duration: 1.0), value: rotatingFlag)
                         }
                     }
                 }
@@ -79,6 +87,10 @@ struct ContentView: View {
     }
     
     func flagTapped(_ number: Int) {
+        rotatingFlag = number
+        withAnimation(.linear(duration: 1.0)) {
+            flagRot += 360
+        }
         if number == correctAnswer {
                 scoreTitle = "Correct"
                 alertMessage = "Your score is \(score + 1)"
@@ -98,6 +110,10 @@ struct ContentView: View {
         questionCount+=1
         countries.shuffle()
         correctAnswer = Int.random(in: 0..<2)
+        withAnimation(nil) {
+            rotatingFlag = nil
+            flagRot = 0
+        }
     }
 }
 
